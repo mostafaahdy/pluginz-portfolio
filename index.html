@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PluginZ Solutions</title>
+<meta name="description" content="PluginZ Solutions, an IT and software company in Cairo. Managed IT, Microsoft 365 and Azure, cybersecurity, networks, custom software and ERP for companies in Egypt, Saudi Arabia and the UAE.">
+<meta property="og:title" content="PluginZ Solutions, our work">
+<meta property="og:description" content="Managed IT, cloud, security, networks and custom software for companies in Egypt, Saudi Arabia and the UAE.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#F6F8FB">
+<link rel="icon" href="assets/icon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;800&family=Montserrat:wght@800&family=IBM+Plex+Mono&family=IBM+Plex+Sans+Arabic:wght@400;600&family=IBM+Plex+Sans:wght@400;600&display=swap">
+<link rel="stylesheet" href="styles.css">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem("pz-theme")==="dark"?"dark":"light"}catch{document.documentElement.dataset.theme="light"}</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"PluginZ Solutions","url":"https://pluginz.co/","foundingDate":"2018","email":"info@pluginz.co","telephone":"+201040944434","sameAs":["https://www.linkedin.com/company/pluginzsolutions","https://www.facebook.com/PluginZSolutions","https://www.instagram.com/pluginzsolutions"]}
+</script>
+</head>
+<body>
+<div id="intro" aria-hidden="true"><button id="skip" type="button" data-t="skip">Skip intro</button></div>
+
+<header id="top">
+  <a class="brand" href="#home" aria-label="PluginZ Solutions"><img class="on-light" src="assets/pluginz-logo-dark-sm.webp" width="412" height="64" alt=""><img class="on-dark" src="assets/pluginz-logo-light-sm.webp" width="412" height="64" alt=""></a>
+  <nav id="nav"></nav>
+  <div class="end">
+    <button id="lang" type="button" lang="ar">العربية</button>
+    <button id="theme" type="button" aria-pressed="false" data-label="theme"><svg viewBox="0 0 24 24" aria-hidden="true"><g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2.500v2M12 19.500v2M2.500 12h2M19.500 12h2M5.300 5.300l1.400 1.400M17.300 17.300l1.400 1.400M5.300 18.700l1.400-1.400M17.300 6.700l1.400-1.400"/></g><path class="moon" d="M20 14.500A8.500 8.500 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500Z"/></svg></button>
+    <a class="btn small" href="#contact" data-t="talk">Get in touch</a>
+    <button id="menu" type="button" aria-expanded="false" aria-controls="nav" data-t="menu">Menu</button>
+  </div>
+</header>
+
+<main>
+<section id="home" class="hero">
+  <canvas id="net" aria-hidden="true"></canvas>
+  <h1 dir="ltr"><span data-t="first">PluginZ</span> <span data-t="last">Solutions</span></h1>
+  <div class="figure"><img src="assets/hero.webp" width="905" height="1380" alt="" data-alt="heroAlt"><canvas id="scan" aria-hidden="true"></canvas></div>
+  <p class="role" data-t="role">IT and software company in Cairo</p>
+  <div class="intro-text">
+    <p data-t="line">The technology team your business runs on.</p>
+  </div>
+  <div class="cta"><a class="btn" href="#projects" data-t="see">See my work</a><a class="btn bare" data-book href="https://pluginz.co/contact/" data-t="book">Book a meeting</a></div>
+</section>
+
+<section id="about" class="about band"><p class="say" id="say"></p><dl id="facts"></dl></section>
+
+<section id="stack" class="stack band"><h2 data-t="stackTitle">From the application down to the rack</h2>
+  <div class="cols"><div id="steps"></div><div class="stage" aria-hidden="true"><div id="planes"></div></div></div>
+</section>
+
+<section class="flood" id="flood" aria-hidden="true"><div><canvas id="word"></canvas></div></section>
+
+<section id="projects" class="projects"><h2 data-t="projectsTitle">Selected work</h2><div id="cards"></div></section>
+
+<section id="clients" class="clients band"><h2 data-t="clientsTitle"></h2><p data-t="clientsText"></p><ul id="logos" dir="ltr"></ul></section>
+
+<section id="lab" class="lab band"><h2 data-t="labTitle">Try the work yourself</h2>
+  <div class="tiles">
+    <article class="t-rack"><h3 data-t="rack.t"></h3><p data-t="rack.d"></p>
+      <div class="ba" dir="ltr"><div id="neat"></div><div id="messy"></div><i></i><span data-t="rack.a"></span><span data-t="rack.b"></span><input id="cable" type="range" min="0" max="100" value="55" data-label="rack.t"></div></article>
+    <article class="t-policy"><h3 data-t="policy.t"></h3><p data-t="policy.d"></p>
+      <div id="topo"></div>
+      <div class="rules"><label><input type="checkbox" id="r-fw" checked><span data-t="policy.fw"></span></label><label><input type="checkbox" id="r-vlan"><span data-t="policy.vlan"></span></label></div>
+      <p id="verdict" role="status"></p></article>
+    <article class="t-term"><h3 data-t="term.t"></h3><p data-t="term.d"></p>
+      <div class="term" dir="ltr"><div id="out" role="log"></div><form id="cmdform"><label for="cmd">visitor@pluginz:~$</label><input id="cmd" autocomplete="off" autocapitalize="off" spellcheck="false" data-label="term.label"></form></div>
+      <div class="keys" id="keys" dir="ltr"></div></article>
+  </div>
+</section>
+
+<section id="services" class="services band"><h2 data-t="servicesTitle"></h2><div class="two" id="services-list"></div><p class="note" data-t="permission"></p></section>
+
+<section id="tools" class="tools band"><h2 data-t="toolsTitle"></h2><div class="filters" id="filters"></div><ul id="wall" dir="ltr"></ul><p class="note" data-t="toolsNote"></p>
+  <div class="edu"><h2 data-t="eduTitle"></h2><ul id="edu"></ul></div></section>
+
+<section id="contact" class="contact band"><svg class="mark" viewBox="0 0 773 517" aria-hidden="true"><path fill="currentColor" d="M0 0H515L204 517H75L321 111H0ZM569 0H698L452 406H773V517H258Z"/></svg><h2 data-t="contactTitle"></h2>
+  <form id="msg"><p class="line1"><label for="who" data-t="form.hi"></label> <input id="who" autocomplete="name"> <label for="need" data-t="form.need"></label> <select id="need"></select></p>
+    <label for="more" data-t="form.more"></label><textarea id="more" rows="3"></textarea>
+    <div class="cta2"><button class="btn" id="wa" type="button" hidden data-t="form.wa"></button><button class="btn" id="mail" type="button" hidden data-t="form.mail"></button><button class="btn line" id="copy" type="button" data-t="form.copy"></button></div>
+    <p class="note" id="formnote" role="status"></p></form>
+  <ul id="links"></ul>
+  <footer><a href="#home" data-t="top">Back to top</a><b aria-hidden="true" dir="ltr">PluginZ Solutions</b></footer>
+</section>
+</main>
+
+<dialog id="case" aria-labelledby="case-t"><div id="case-body"></div></dialog>
+
+<noscript><p style="padding:24px">PluginZ Solutions, IT and software company in Cairo. <a href="https://pluginz.co/">pluginz.co</a></p></noscript>
+<script src="content.js"></script>
+<script src="hero.js"></script>
+<script src="logos.js"></script>
+<script src="art.js"></script>
+<script src="app.js"></script>
+<script src="effects.js"></script>
+</body>
+</html>
