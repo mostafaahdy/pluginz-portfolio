@@ -78,7 +78,7 @@ window.SITE = {
     eduTitle: "Certification and vendor programmes",
     edu: [
       ["ISO/IEC 27001:2022", "Certified"],
-      ["Microsoft CSP", "Authorised reseller"],
+      ["Microsoft CSP", "Authorized partner"],
       ["Dell Technologies Partner Program", "Authorized"],
       ["Lenovo 360", "Authorized"],
       ["Google Cloud Partner Network", "Registered"]
@@ -158,7 +158,7 @@ window.SITE = {
     eduTitle: "الشهادات وبرامج الموردين",
     edu: [
       ["ISO/IEC 27001:2022", "شهادة معتمدة"],
-      ["Microsoft CSP", "بائع تراخيص مصرح له"],
+      ["Microsoft CSP", "شريك معتمد"],
       ["Dell Technologies Partner Program", "فئة Authorized"],
       ["Lenovo 360", "فئة Authorized"],
       ["Google Cloud Partner Network", "مستوى Registered"]
