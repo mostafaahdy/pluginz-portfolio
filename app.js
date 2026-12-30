@@ -9,7 +9,7 @@ let lang=store.get('pz-lang')==='ar'?'ar':'en', T=D[lang];
 
 /* ---------- text ---------- */
 // card background, card text, section colour behind it
-const CARD=[['#1A2539','#EEF2F7','#E04A26'],['#EEF2F7','#0F1622','#F5C0AC'],['#0F1622','#EEF2F7','#E1E7EF'],['#1A2539','#EEF2F7','#F5C0AC'],['#EEF2F7','#0F1622','#E04A26'],['#0F1622','#EEF2F7','#E1E7EF']];
+const CARD=[['#1A2539','#EEF2F7','#E04A26'],['#EEF2F7','#0F1622','#F5C0AC'],['#0F1622','#EEF2F7','#2E405A'],['#1A2539','#EEF2F7','#F5C0AC'],['#EEF2F7','#0F1622','#E04A26'],['#0F1622','#EEF2F7','#2E405A']];
 const chips=a=>`<ul class="chips">${a.map(x=>`<li>${x}</li>`).join('')}</ul>`;
 const cover=(p,name)=>p.cover?`<img src="${p.cover}" alt="${name}" loading="lazy">`:ART[p.art]();
 
@@ -47,7 +47,7 @@ function render(){
   topo(); policy(); frame(true);
 }
 
-/* ---------- language and theme change with a circular wipe ---------- */
+/* ---------- language change with a circular wipe ---------- */
 const menu=o=>{$('header').classList.toggle('open',o);$('#menu').setAttribute('aria-expanded',o);$('#menu').textContent=o?T.close:T.menu};
 $('#menu').onclick=()=>menu(!$('header').classList.contains('open'));
 $('#nav').onclick=()=>menu(false);
@@ -60,11 +60,6 @@ function wipe(e,go){
 }
 $('#lang').onclick=e=>{menu(false);wipe(e,()=>{lang=lang==='ar'?'en':'ar';store.set('pz-lang',lang);render();dispatchEvent(new Event('langchange'))})};
 
-/* ---------- light and dark ---------- */
-const root=document.documentElement, dark=()=>root.dataset.theme==='dark';
-const paint=()=>{$('#theme').setAttribute('aria-pressed',dark());$('meta[name=theme-color]').content=dark()?'#0F1622':'#F6F8FB'};
-$('#theme').onclick=e=>wipe(e,()=>{root.dataset.theme=dark()?'light':'dark';store.set('pz-theme',root.dataset.theme);paint();dispatchEvent(new Event('themechange'))});
-paint();
 
 /* ---------- everything tied to scrolling ---------- */
 let last=-1, navOn='', queued=false;
