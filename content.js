@@ -81,7 +81,7 @@ window.SITE = {
       ["Microsoft CSP", "Authorized partner"],
       ["Dell Technologies Partner Program", "Authorized"],
       ["Lenovo 360", "Authorized"],
-      ["Google Cloud Partner Network", "Registered"]
+      ["Google Cloud Partner Network", "Authorized partner"]
     ],
 
     contactTitle: "Tell us what you need",
@@ -161,7 +161,7 @@ window.SITE = {
       ["Microsoft CSP", "شريك معتمد"],
       ["Dell Technologies Partner Program", "فئة Authorized"],
       ["Lenovo 360", "فئة Authorized"],
-      ["Google Cloud Partner Network", "مستوى Registered"]
+      ["Google Cloud Partner Network", "شريك معتمد"]
     ],
 
     contactTitle: "أخبرنا ما الذي تحتاجه",
